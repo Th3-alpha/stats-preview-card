@@ -33,12 +33,12 @@
     .card-content {
       color: white;
       width: 50%;
-      font-size: 15px;
+      font-size: 0.9375rem;
       padding: 50px;
     }
 
     .card-content h1 {
-      font-size: 32px;
+      font-size: 2rem;
       font-weight: 700;
       color: hsl(0, 0%, 100%);
       margin-bottom: 25px;
@@ -86,20 +86,21 @@
 
     .stat h2 {
       font-family: 'Inter', sans-serif;
-      font-size: 24px;
+      font-size: 1.5rem;
       font-weight: 700;
       color: white;
     }
 
     .stat p {
       font-family: 'Lexend Deca', sans-serif;
-      font-size: 11px;
+      font-size: 0.6875rem;
       color: hsla(0, 0%, 100%, 0.6);
       text-transform: uppercase;
     }
 
     .attribution {
-      font-size: 11px; text-align: center;
+      font-size: 0.6875rem; 
+      text-align: center;
       color: white;
     }
 
@@ -172,7 +173,10 @@
     </section>
 
     <div class="card-image">
-      <img src="./images/image-header-desktop.jpg" alt="People in office">
+      <picture>
+        <source media="(max-width: 600px)" srcset="./images/image-header-mobile.jpg">
+        <img src="./images/image-header-desktop.jpg" alt="People in office">
+      </picture>
     </div>
 
   </main>
