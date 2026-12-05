@@ -59,7 +59,7 @@
     }
 
     .description {
-      font-size: 15px;
+      font-size: 0.9375rem;
       line-height: 1.6;
       color: hsla(0, 0%, 100%, 0.75);
     }
@@ -84,14 +84,14 @@
       margin-top: 40px;
     }
 
-    .stat h2 {
+    .stat dd {
       font-family: 'Inter', sans-serif;
       font-size: 1.5rem;
       font-weight: 700;
       color: white;
     }
 
-    .stat p {
+    .stat dt {
       font-family: 'Lexend Deca', sans-serif;
       font-size: 0.6875rem;
       color: hsla(0, 0%, 100%, 0.6);
@@ -107,6 +107,11 @@
     .attribution a {
       color: hsl(228, 45%, 44%); 
     }
+
+    .stat {
+        display: flex;
+        flex-direction: column-reverse;
+      }
 
     @media (max-width: 600px) {
       .card {
@@ -151,24 +156,22 @@
         experience, and overall efficiency.
       </p>
 
-      <div class="stats">
-
+      <dl class="stats">
         <div class="stat">
-          <h2>10k+</h2>
-          <p>Companies</p>
+          <dt>Companies</dt>
+          <dd>10k+</dd>
         </div>
 
         <div class="stat">
-          <h2>314</h2>
-          <p>Templates</p>
+          <dt>Templates</dt>
+          <dd>314</dd>
         </div>
 
         <div class="stat">
-          <h2>12M+</h2>
-          <p>Queries</p>
+          <dt>Queries</dt>
+          <dd>12M+</dd>
         </div>
-
-      </div>
+      </dl>
 
     </section>
 
